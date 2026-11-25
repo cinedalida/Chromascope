@@ -406,6 +406,60 @@ The app currently runs only against a local backend. Before user testing on phon
 
 ---
 
+## 16. AR Smoothing Experiment
+
+Software Engineering 2 project: the AR try-on's landmark smoother (EMA, alpha 0.5) is compared with a One Euro filter (Casiez, Roussel, & Vogel, 2012) for jitter, lag and processing time. Build plan: `docs/AR_SMOOTHING_REFACTOR_PLAN.md`.
+
+### **Choosing the smoother (URL settings)**
+
+The smoother sits behind one interface (`frontend/src/utils/smoothing/`) and is picked by URL. With no settings, the try-on runs exactly the original EMA with alpha 0.5.
+
+| Setting | Example | Effect |
+| ------- | ------- | ------ |
+| `smoother` | `ema` or `oneeuro` | Picks the strategy. Default `ema`. |
+| `alpha` | `0.3` | EMA alpha, in (0, 1]. Default `0.5`. |
+| `minCutoff`, `beta`, `dCutoff` | `1`, `10`, `1` | One Euro settings (Hz, normalized units per second, Hz). Defaults are in `smootherConfig.js`. |
+
+Example: `/ar-tryon?smoother=oneeuro`. A bad value falls back to its default with a console warning. With the performance readout on, a `Smoother:` line shows which mode is running, and after 30 seconds the readout adds median FPS and the smoothing time per frame (mean and 95th percentile).
+
+### **Recording a clip (dev only)**
+
+The recorder saves raw landmark **coordinates** only, never images or video, and does not exist in production builds.
+
+1. `cd frontend && npm run dev`, then open `http://localhost:5173/dev/ar-page` (no sign-in) and click **Start Try-On Now**.
+2. Click **Record landmarks (dev)** (bottom right). Set Researcher (R1, R2, R3), Scenario (still, slowTurn, fastTurn, talking), Lighting (bright, dim) and Device. Leave Clip ID empty to use the suggested one.
+3. Press **Record**: a 3-second countdown, then 10 seconds of recording. The clip downloads as `<clipId>.json`.
+4. Move clips into `data/recordings/` at the repository root. That folder is git-ignored: face geometry is biometric data and is never committed.
+
+### **Tuning, replay and summary**
+
+Run from the repository root. Scripts are plain Node (ESM) in `tools/replay/` and use the app's own smoother classes. R1 clips are used only for tuning; R2 and R3 clips only for the comparison.
+
+```bash
+# 1. Tune One Euro on R1 clips only -> tools/replay/tuned.json, results/tuning_grid.csv
+node tools/replay/tune.mjs --clips data/recordings
+
+# 2. Run every condition (raw, EMA 0.2/0.3/0.5/0.7/0.9, tuned One Euro) on every clip -> results/results.csv
+node tools/replay/replay.mjs --clips data/recordings --conditions tools/replay/conditions.json --out results/results.csv --timing
+
+# 3. Paired comparison on R2 and R3 clips -> results/summary.csv, results/tradeoff.csv
+node tools/replay/summarize.mjs --results results/results.csv
+```
+
+Without `--timing`, `replay.mjs` leaves `msPerFrame` empty so two runs give byte-identical CSVs; with it, `msPerFrame` is the Node replay time (the in-app readout is the number used for performance targets). Metric definitions (jitter, lag measured in 2D per landmark, tracking error) are documented at the top of `tools/replay/metrics.js`.
+
+### **Tests**
+
+```bash
+cd frontend
+npm test            # Vitest: smoother unit tests (TC-U1 to TC-U8), metrics (TC-M1), replay (TC-I1), overlay (TC-I2)
+npm run test:unit   # the older node:test utility tests
+```
+
+On Windows, run `npm test` from PowerShell. Under Git Bash the lowercase `c:` drive path can make Vitest fail with `Cannot read properties of undefined (reading 'config')`. Manual system tests (TC-S1 to TC-S4) are listed in `tools/replay/MANUAL_TESTS.md`. Code metrics before and after the refactor are in `results/code_metrics_before.txt` and `results/code_metrics_after.txt`.
+
+---
+
 ## License
 
 This project is licensed under the MIT License - see the `LICENSE` file for details.

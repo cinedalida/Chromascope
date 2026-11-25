@@ -1,0 +1,47 @@
+AR smoothing experiment: code metrics (before the refactor)
+Generated 2026-11-25T03:29:26Z on branch se2/ar-smoothing (HEAD 46271f9).
+Method: each file read with 'git show <commit>:<path>' (no checkout); complexity from
+ESLint v10.14.0 rule complexity: [warn, 0] with JSX parsing and no other rules;
+line counts from cloc v1.90 (npm package cloc@2.8.0 via npx, not a project dependency). Tests are excluded.
+
+=== BEFORE (last commit before the Phase 2 refactor): commit 4ad33d2 (test: add vitest and golden output for current EMA smoother) ===
+
+--- Files measured ---
+  frontend/src/components/ar-tryon/AROverlayCanvas.jsx
+  frontend/src/utils/landmarkSmoothing.js
+
+--- Cyclomatic complexity per function (ESLint complexity rule, threshold 0) ---
+  frontend/src/components/ar-tryon/AROverlayCanvas.jsx
+    line   25  complexity   2  Function 'coverRect'
+    line   42  complexity   1  Function 'drawMirroredFrame'
+    line   52  complexity   1  Function 'drawSplitDivider'
+    line   85  complexity   2  Function 'drawLandmarkNumbers'
+    line   88  complexity   3  Arrow function
+    line  124  complexity   7  Function 'AROverlayCanvas'
+    line  143  complexity   1  Arrow function
+    line  157  complexity   1  Arrow function
+    line  158  complexity   4  Method 'capture'
+    line  164  complexity   1  Method 'resetSkin'
+    line  171  complexity   1  Arrow function
+    line  174  complexity   4  Async function 'init'
+    line  188  complexity   2  Arrow function
+    line  196  complexity  11  Arrow function
+    line  209  complexity  26  Function 'tick'
+    line  283  complexity   2  Arrow function
+  frontend/src/utils/landmarkSmoothing.js
+    line   18  complexity   2  Function 'smoothLandmarks'
+    line   19  complexity   3  Arrow function
+  Summary: 18 functions, total complexity 74, mean 4.11, max 26
+
+--- Line counts (cloc --by-file) ---
+  
+  github.com/AlDanial/cloc v 1.90
+  -------------------------------------------------------------------------------------------------------
+  File                                                                blank        comment           code
+  -------------------------------------------------------------------------------------------------------
+  frontend/src/components/ar-tryon/AROverlayCanvas.jsx                   29             69            200
+  frontend/src/utils/landmarkSmoothing.js                                 2             19             13
+  -------------------------------------------------------------------------------------------------------
+  SUM:                                                                   31             88            213
+  -------------------------------------------------------------------------------------------------------
+

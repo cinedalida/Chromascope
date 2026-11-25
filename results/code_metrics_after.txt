@@ -1,0 +1,147 @@
+AR smoothing experiment: code metrics (after the refactor)
+Generated 2026-11-25T03:29:28Z on branch se2/ar-smoothing (HEAD 46271f9).
+Method: each file read with 'git show <commit>:<path>' (no checkout); complexity from
+ESLint v10.14.0 rule complexity: [warn, 0] with JSX parsing and no other rules;
+line counts from cloc v1.90 (npm package cloc@2.8.0 via npx, not a project dependency). Tests are excluded.
+
+=== AFTER REFACTOR ONLY (Phase 2; behavior unchanged): commit 714d7eb (refactor: move landmark smoothing behind LandmarkSmoother strategy interface) ===
+
+--- Files measured ---
+  frontend/src/components/ar-tryon/AROverlayCanvas.jsx
+  frontend/src/utils/landmarkSmoothing.js
+  frontend/src/utils/smoothing/EmaSmoother.js
+  frontend/src/utils/smoothing/LandmarkSmoother.js
+  frontend/src/utils/smoothing/createSmoother.js
+  frontend/src/utils/smoothing/index.js
+
+--- Cyclomatic complexity per function (ESLint complexity rule, threshold 0) ---
+  frontend/src/components/ar-tryon/AROverlayCanvas.jsx
+    line   25  complexity   2  Function 'coverRect'
+    line   42  complexity   1  Function 'drawMirroredFrame'
+    line   52  complexity   1  Function 'drawSplitDivider'
+    line   85  complexity   2  Function 'drawLandmarkNumbers'
+    line   88  complexity   3  Arrow function
+    line  124  complexity   7  Function 'AROverlayCanvas'
+    line  143  complexity   1  Arrow function
+    line  151  complexity   1  Arrow function
+    line  161  complexity   1  Arrow function
+    line  162  complexity   4  Method 'capture'
+    line  168  complexity   1  Method 'resetSkin'
+    line  175  complexity   1  Arrow function
+    line  178  complexity   4  Async function 'init'
+    line  192  complexity   2  Arrow function
+    line  200  complexity  11  Arrow function
+    line  213  complexity  26  Function 'tick'
+    line  289  complexity   2  Arrow function
+  frontend/src/utils/landmarkSmoothing.js
+  frontend/src/utils/smoothing/EmaSmoother.js
+    line   22  complexity   2  Function 'emaStep'
+    line   23  complexity   3  Arrow function
+    line   40  complexity   3  Constructor
+    line   47  complexity   1  Method 'smooth'
+    line   52  complexity   1  Method 'reset'
+  frontend/src/utils/smoothing/LandmarkSmoother.js
+  frontend/src/utils/smoothing/createSmoother.js
+    line   14  complexity   4  Function 'createSmoother'
+  frontend/src/utils/smoothing/index.js
+  Summary: 23 functions, total complexity 84, mean 3.65, max 26
+
+--- Line counts (cloc --by-file) ---
+  
+  github.com/AlDanial/cloc v 1.90
+  -------------------------------------------------------------------------------------------------------
+  File                                                                blank        comment           code
+  -------------------------------------------------------------------------------------------------------
+  frontend/src/components/ar-tryon/AROverlayCanvas.jsx                   29             71            204
+  frontend/src/utils/smoothing/EmaSmoother.js                             6             22             27
+  frontend/src/utils/smoothing/createSmoother.js                          1             11             10
+  frontend/src/utils/smoothing/index.js                                   0              0              2
+  frontend/src/utils/landmarkSmoothing.js                                 0              7              1
+  frontend/src/utils/smoothing/LandmarkSmoother.js                        0             23              1
+  -------------------------------------------------------------------------------------------------------
+  SUM:                                                                   36            134            245
+  -------------------------------------------------------------------------------------------------------
+
+=== AFTER ALL PHASES (adds One Euro, URL selection, FR8 timing and the DEV recorder hook): commit 46271f9 (test: add unit, metric, and integration tests for smoothing) ===
+
+--- Files measured ---
+  frontend/src/components/ar-tryon/AROverlayCanvas.jsx
+  frontend/src/utils/landmarkSmoothing.js
+  frontend/src/utils/smoothing/EmaSmoother.js
+  frontend/src/utils/smoothing/LandmarkSmoother.js
+  frontend/src/utils/smoothing/LowPassFilter.js
+  frontend/src/utils/smoothing/OneEuroSmoother.js
+  frontend/src/utils/smoothing/createSmoother.js
+  frontend/src/utils/smoothing/index.js
+  frontend/src/utils/smoothing/smootherConfig.js
+
+--- Cyclomatic complexity per function (ESLint complexity rule, threshold 0) ---
+  frontend/src/components/ar-tryon/AROverlayCanvas.jsx
+    line   25  complexity   2  Function 'coverRect'
+    line   42  complexity   1  Function 'drawMirroredFrame'
+    line   52  complexity   1  Function 'drawSplitDivider'
+    line   85  complexity   2  Function 'drawLandmarkNumbers'
+    line   88  complexity   3  Arrow function
+    line  129  complexity   8  Function 'AROverlayCanvas'
+    line  150  complexity   1  Arrow function
+    line  160  complexity   1  Arrow function
+    line  171  complexity   1  Arrow function
+    line  172  complexity   4  Method 'capture'
+    line  178  complexity   1  Method 'resetSkin'
+    line  185  complexity   1  Arrow function
+    line  188  complexity   4  Async function 'init'
+    line  202  complexity   2  Arrow function
+    line  210  complexity  11  Arrow function
+    line  223  complexity  29  Function 'tick'
+    line  305  complexity   2  Arrow function
+  frontend/src/utils/landmarkSmoothing.js
+  frontend/src/utils/smoothing/EmaSmoother.js
+    line   22  complexity   2  Function 'emaStep'
+    line   23  complexity   3  Arrow function
+    line   40  complexity   3  Constructor
+    line   47  complexity   1  Method 'smooth'
+    line   52  complexity   1  Method 'reset'
+  frontend/src/utils/smoothing/LandmarkSmoother.js
+  frontend/src/utils/smoothing/LowPassFilter.js
+    line   12  complexity   1  Function 'smoothingAlpha'
+    line   18  complexity   1  Function 'lowpass'
+    line   28  complexity   1  Constructor
+    line   33  complexity   2  Method 'filter'
+    line   39  complexity   1  Method 'reset'
+  frontend/src/utils/smoothing/OneEuroSmoother.js
+    line   30  complexity   5  Constructor
+    line   42  complexity  11  Method 'smooth'
+    line   92  complexity   1  Private method #step
+    line  104  complexity   1  Method 'reset'
+  frontend/src/utils/smoothing/createSmoother.js
+    line   16  complexity   5  Function 'createSmoother'
+  frontend/src/utils/smoothing/index.js
+  frontend/src/utils/smoothing/smootherConfig.js
+    line   17  complexity   2  Method 'ok'
+    line   18  complexity   1  Method 'ok'
+    line   19  complexity   1  Method 'ok'
+    line   21  complexity   1  Method 'ok'
+    line   24  complexity   5  Function 'readNumber'
+    line   37  complexity   7  Function 'parseSmootherParams'
+    line   60  complexity   2  Function 'describeSmoother'
+  Summary: 39 functions, total complexity 132, mean 3.38, max 29
+
+--- Line counts (cloc --by-file) ---
+  
+  github.com/AlDanial/cloc v 1.90
+  -------------------------------------------------------------------------------------------------------
+  File                                                                blank        comment           code
+  -------------------------------------------------------------------------------------------------------
+  frontend/src/components/ar-tryon/AROverlayCanvas.jsx                   29             79            212
+  frontend/src/utils/smoothing/OneEuroSmoother.js                         9             25             74
+  frontend/src/utils/smoothing/smootherConfig.js                          6             17             42
+  frontend/src/utils/smoothing/EmaSmoother.js                             6             22             27
+  frontend/src/utils/smoothing/LowPassFilter.js                           5             17             21
+  frontend/src/utils/smoothing/createSmoother.js                          1             12             13
+  frontend/src/utils/smoothing/index.js                                   0              0              5
+  frontend/src/utils/landmarkSmoothing.js                                 0              7              1
+  frontend/src/utils/smoothing/LandmarkSmoother.js                        0             23              1
+  -------------------------------------------------------------------------------------------------------
+  SUM:                                                                   56            202            396
+  -------------------------------------------------------------------------------------------------------
+
