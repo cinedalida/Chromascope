@@ -1,0 +1,53 @@
+{
+  "minCutoff": 0.00625,
+  "beta": 30,
+  "dCutoff": 1,
+  "units": {
+    "minCutoff": "Hz",
+    "beta": "normalized units per second (plan grid x 1000)",
+    "dCutoff": "Hz"
+  },
+  "selection": "lowest mean still jitter among settings with median lag <= EMA 0.5",
+  "noneQualified": false,
+  "meanJitterStill": 0.00026205406196938997,
+  "medianLagMove": 9.5,
+  "baselineEma05": {
+    "meanJitterStill": 0.0003582837636931315,
+    "medianLagMove": 12
+  },
+  "widenings": [
+    {
+      "round": 1,
+      "param": "minCutoff",
+      "added": 0.025
+    },
+    {
+      "round": 2,
+      "param": "minCutoff",
+      "added": 0.0125
+    },
+    {
+      "round": 3,
+      "param": "minCutoff",
+      "added": 0.00625
+    }
+  ],
+  "stillOnGridEdge": [
+    "minCutoff"
+  ],
+  "gridSize": 80,
+  "r1Clips": {
+    "still": [
+      "R1-still-bright-lenovo83sc",
+      "R1-still-dim-lenovo83sc"
+    ],
+    "movement": [
+      "R1-fastTurn-bright-lenovo83sc",
+      "R1-fastTurn-dim-lenovo83sc",
+      "R1-slowTurn-bright-lenovo83sc",
+      "R1-slowTurn-dim-lenovo83sc",
+      "R1-talking-bright-lenovo83sc",
+      "R1-talking-dim-lenovo83sc"
+    ]
+  }
+}

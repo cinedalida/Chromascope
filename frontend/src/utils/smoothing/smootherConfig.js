@@ -3,15 +3,15 @@
  *
  *   ?smoother=ema|oneeuro                 strategy, default ema
  *   &alpha=0.3                            EMA alpha, in (0, 1], default 0.5
- *   &minCutoff=1.0&beta=0.01&dCutoff=1.0  One Euro params, see ONE_EURO_DEFAULTS
+ *   &minCutoff=0.00625&beta=30&dCutoff=1  One Euro params, see ONE_EURO_DEFAULTS
  *
  * No parameters gives exactly the original behavior (EMA, alpha 0.5). A bad value
  * falls back to its default with a console warning.
  */
 export const EMA_DEFAULTS = Object.freeze({ alpha: 0.5 });
 
-// Placeholders until tuning (plan Phase 7); replace with the tuned values once known.
-export const ONE_EURO_DEFAULTS = Object.freeze({ minCutoff: 1.0, beta: 0.0, dCutoff: 1.0 });
+// Tuned on R1 clips only (tools/replay/tuned.json); beta is in normalized units per second.
+export const ONE_EURO_DEFAULTS = Object.freeze({ minCutoff: 0.00625, beta: 30, dCutoff: 1.0 });
 
 const RULES = {
   alpha: { ok: (v) => v > 0 && v <= 1, text: "a number in (0, 1]" },
