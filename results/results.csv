@@ -1,0 +1,169 @@
+clipId,researcher,scenario,lighting,device,condition,params,nFrames,jitter,lagMs,trackErr,msPerFrame
+R1-fastTurn-bright-lenovo83sc,R1,fastTurn,bright,LENOVO 83SC,raw,{},596,,0,0.01613311361278084,
+R1-fastTurn-bright-lenovo83sc,R1,fastTurn,bright,LENOVO 83SC,ema0.2,"{""alpha"":0.2}",596,,63,0.06832339039990167,0.01009413629161079
+R1-fastTurn-bright-lenovo83sc,R1,fastTurn,bright,LENOVO 83SC,ema0.3,"{""alpha"":0.3}",596,,35,0.04038117468013597,0.009380031695710861
+R1-fastTurn-bright-lenovo83sc,R1,fastTurn,bright,LENOVO 83SC,ema0.5,"{""alpha"":0.5}",596,,12,0.017509823490485934,0.009261648177487791
+R1-fastTurn-bright-lenovo83sc,R1,fastTurn,bright,LENOVO 83SC,ema0.7,"{""alpha"":0.7}",596,,3,0.011209418121356885,0.00754405705230213
+R1-fastTurn-bright-lenovo83sc,R1,fastTurn,bright,LENOVO 83SC,ema0.9,"{""alpha"":0.9}",596,,0,0.014406855863219607,0.007837717908080268
+R1-fastTurn-bright-lenovo83sc,R1,fastTurn,bright,LENOVO 83SC,oneeuro,"{""minCutoff"":0.00625,""beta"":30,""dCutoff"":1}",596,,7,0.01886364143949187,0.01446370839934671
+R1-fastTurn-dim-lenovo83sc,R1,fastTurn,dim,LENOVO 83SC,raw,{},638,,0,0.024743038662194846,
+R1-fastTurn-dim-lenovo83sc,R1,fastTurn,dim,LENOVO 83SC,ema0.2,"{""alpha"":0.2}",638,,59,0.09584022019933637,0.009023573573570259
+R1-fastTurn-dim-lenovo83sc,R1,fastTurn,dim,LENOVO 83SC,ema0.3,"{""alpha"":0.3}",638,,32,0.056069578381126695,0.5252390390390481
+R1-fastTurn-dim-lenovo83sc,R1,fastTurn,dim,LENOVO 83SC,ema0.5,"{""alpha"":0.5}",638,,10,0.02408567595223512,0.007409909909910511
+R1-fastTurn-dim-lenovo83sc,R1,fastTurn,dim,LENOVO 83SC,ema0.7,"{""alpha"":0.7}",638,,3,0.016975066031077523,0.009164714714716256
+R1-fastTurn-dim-lenovo83sc,R1,fastTurn,dim,LENOVO 83SC,ema0.9,"{""alpha"":0.9}",638,,0,0.022246110972620824,0.007025975975968824
+R1-fastTurn-dim-lenovo83sc,R1,fastTurn,dim,LENOVO 83SC,oneeuro,"{""minCutoff"":0.00625,""beta"":30,""dCutoff"":1}",638,,4,0.02467209852155718,0.024824324324333052
+R1-slowTurn-bright-lenovo83sc,R1,slowTurn,bright,LENOVO 83SC,raw,{},494,,0,0.008204983554677102,
+R1-slowTurn-bright-lenovo83sc,R1,slowTurn,bright,LENOVO 83SC,ema0.2,"{""alpha"":0.2}",494,,73,0.04325129640840806,0.015198848368515032
+R1-slowTurn-bright-lenovo83sc,R1,slowTurn,bright,LENOVO 83SC,ema0.3,"{""alpha"":0.3}",494,,44,0.025415538056060664,0.013154126679464735
+R1-slowTurn-bright-lenovo83sc,R1,slowTurn,bright,LENOVO 83SC,ema0.5,"{""alpha"":0.5}",494,,15,0.010955374531334753,0.009870249520153895
+R1-slowTurn-bright-lenovo83sc,R1,slowTurn,bright,LENOVO 83SC,ema0.7,"{""alpha"":0.7}",494,,5,0.006011667107702828,0.011624952015365349
+R1-slowTurn-bright-lenovo83sc,R1,slowTurn,bright,LENOVO 83SC,ema0.9,"{""alpha"":0.9}",494,,1,0.007237142153560016,0.0077942418426264586
+R1-slowTurn-bright-lenovo83sc,R1,slowTurn,bright,LENOVO 83SC,oneeuro,"{""minCutoff"":0.00625,""beta"":30,""dCutoff"":1}",494,,12,0.013779770480021044,0.011429558541290318
+R1-slowTurn-dim-lenovo83sc,R1,slowTurn,dim,LENOVO 83SC,raw,{},571,,0,0.015705196361106774,
+R1-slowTurn-dim-lenovo83sc,R1,slowTurn,dim,LENOVO 83SC,ema0.2,"{""alpha"":0.2}",571,,64,0.06602432097370141,0.008081456953634537
+R1-slowTurn-dim-lenovo83sc,R1,slowTurn,dim,LENOVO 83SC,ema0.3,"{""alpha"":0.3}",571,,36,0.03884492428861195,0.0076647350993513125
+R1-slowTurn-dim-lenovo83sc,R1,slowTurn,dim,LENOVO 83SC,ema0.5,"{""alpha"":0.5}",571,,12,0.01681969669446774,0.009007615894036565
+R1-slowTurn-dim-lenovo83sc,R1,slowTurn,dim,LENOVO 83SC,ema0.7,"{""alpha"":0.7}",571,,3,0.011057140172081831,0.013231456953661602
+R1-slowTurn-dim-lenovo83sc,R1,slowTurn,dim,LENOVO 83SC,ema0.9,"{""alpha"":0.9}",571,,0,0.014073555235250466,0.01294321192056679
+R1-slowTurn-dim-lenovo83sc,R1,slowTurn,dim,LENOVO 83SC,oneeuro,"{""minCutoff"":0.00625,""beta"":30,""dCutoff"":1}",571,,7,0.018573060116291062,0.021020364238412963
+R1-still-bright-lenovo83sc,R1,still,bright,LENOVO 83SC,raw,{},599,0.0003327168612057232,,,
+R1-still-bright-lenovo83sc,R1,still,bright,LENOVO 83SC,ema0.2,"{""alpha"":0.2}",599,0.0002729006919130539,,,0.061100158730152454
+R1-still-bright-lenovo83sc,R1,still,bright,LENOVO 83SC,ema0.3,"{""alpha"":0.3}",599,0.00029236125128755006,,,0.03806079365081926
+R1-still-bright-lenovo83sc,R1,still,bright,LENOVO 83SC,ema0.5,"{""alpha"":0.5}",599,0.00031182775230813043,,,0.04497603174604592
+R1-still-bright-lenovo83sc,R1,still,bright,LENOVO 83SC,ema0.7,"{""alpha"":0.7}",599,0.00032283267921366703,,,0.043849365079342305
+R1-still-bright-lenovo83sc,R1,still,bright,LENOVO 83SC,ema0.9,"{""alpha"":0.9}",599,0.0003298507361111467,,,0.0556753968254068
+R1-still-bright-lenovo83sc,R1,still,bright,LENOVO 83SC,oneeuro,"{""minCutoff"":0.00625,""beta"":30,""dCutoff"":1}",599,0.00023639093336066827,,,0.0828596825396845
+R1-still-dim-lenovo83sc,R1,still,dim,LENOVO 83SC,raw,{},609,0.00044113062333732867,,,
+R1-still-dim-lenovo83sc,R1,still,dim,LENOVO 83SC,ema0.2,"{""alpha"":0.2}",609,0.0003436950280319023,,,0.060721273291964174
+R1-still-dim-lenovo83sc,R1,still,dim,LENOVO 83SC,ema0.3,"{""alpha"":0.3}",609,0.0003720629852889203,,,0.042335248447202024
+R1-still-dim-lenovo83sc,R1,still,dim,LENOVO 83SC,ema0.5,"{""alpha"":0.5}",609,0.0004047397750781326,,,0.018530590062106927
+R1-still-dim-lenovo83sc,R1,still,dim,LENOVO 83SC,ema0.7,"{""alpha"":0.7}",609,0.00042358687949540645,,,0.016577795031076585
+R1-still-dim-lenovo83sc,R1,still,dim,LENOVO 83SC,ema0.9,"{""alpha"":0.9}",609,0.0004359727465660239,,,0.015704968944086014
+R1-still-dim-lenovo83sc,R1,still,dim,LENOVO 83SC,oneeuro,"{""minCutoff"":0.00625,""beta"":30,""dCutoff"":1}",609,0.00028771719057811167,,,0.02818043478260389
+R1-talking-bright-lenovo83sc,R1,talking,bright,LENOVO 83SC,raw,{},619,,0,0.0011741547052848424,
+R1-talking-bright-lenovo83sc,R1,talking,bright,LENOVO 83SC,ema0.2,"{""alpha"":0.2}",619,,52,0.007236521305703128,0.016879384615412375
+R1-talking-bright-lenovo83sc,R1,talking,bright,LENOVO 83SC,ema0.3,"{""alpha"":0.3}",619,,31,0.004474984601127305,0.015934923076936405
+R1-talking-bright-lenovo83sc,R1,talking,bright,LENOVO 83SC,ema0.5,"{""alpha"":0.5}",619,,12,0.002023037420237821,0.01870553846153668
+R1-talking-bright-lenovo83sc,R1,talking,bright,LENOVO 83SC,ema0.7,"{""alpha"":0.7}",619,,5,0.001018993189585492,0.018201999999999736
+R1-talking-bright-lenovo83sc,R1,talking,bright,LENOVO 83SC,ema0.9,"{""alpha"":0.9}",619,,1,0.0010274480202496533,0.01779507692307771
+R1-talking-bright-lenovo83sc,R1,talking,bright,LENOVO 83SC,oneeuro,"{""minCutoff"":0.00625,""beta"":30,""dCutoff"":1}",619,,33,0.007127837037377923,0.03912707692308266
+R1-talking-dim-lenovo83sc,R1,talking,dim,LENOVO 83SC,raw,{},588,,0,0.0017527936578670726,
+R1-talking-dim-lenovo83sc,R1,talking,dim,LENOVO 83SC,ema0.2,"{""alpha"":0.2}",588,,54,0.009984794641734067,0.06152532258063495
+R1-talking-dim-lenovo83sc,R1,talking,dim,LENOVO 83SC,ema0.3,"{""alpha"":0.3}",588,,32,0.006321734290653354,0.02127467741936104
+R1-talking-dim-lenovo83sc,R1,talking,dim,LENOVO 83SC,ema0.5,"{""alpha"":0.5}",588,,14,0.0028872770707419775,0.02528951612902963
+R1-talking-dim-lenovo83sc,R1,talking,dim,LENOVO 83SC,ema0.7,"{""alpha"":0.7}",588,,5,0.0014774520277269934,0.02565500000000318
+R1-talking-dim-lenovo83sc,R1,talking,dim,LENOVO 83SC,ema0.9,"{""alpha"":0.9}",588,,1,0.0015358297052651875,0.026705483870984842
+R1-talking-dim-lenovo83sc,R1,talking,dim,LENOVO 83SC,oneeuro,"{""minCutoff"":0.00625,""beta"":30,""dCutoff"":1}",588,,40,0.009236666125216153,0.10366451612902189
+R2-fastTurn-bright-acerpredatorph31555,R2,fastTurn,bright,Acer Predator PH315-55,raw,{},678,,0,0.008913794502488748,
+R2-fastTurn-bright-acerpredatorph31555,R2,fastTurn,bright,Acer Predator PH315-55,ema0.2,"{""alpha"":0.2}",678,,55,0.04375187052664721,2.6877708683472705
+R2-fastTurn-bright-acerpredatorph31555,R2,fastTurn,bright,Acer Predator PH315-55,ema0.3,"{""alpha"":0.3}",678,,32,0.025760278647885188,0.02720336134452915
+R2-fastTurn-bright-acerpredatorph31555,R2,fastTurn,bright,Acer Predator PH315-55,ema0.5,"{""alpha"":0.5}",678,,11,0.011239415557396965,0.026731512604989703
+R2-fastTurn-bright-acerpredatorph31555,R2,fastTurn,bright,Acer Predator PH315-55,ema0.7,"{""alpha"":0.7}",678,,3,0.00656770236290153,0.03092983193276495
+R2-fastTurn-bright-acerpredatorph31555,R2,fastTurn,bright,Acer Predator PH315-55,ema0.9,"{""alpha"":0.9}",678,,1,0.007898088665402505,0.027050000000016138
+R2-fastTurn-bright-acerpredatorph31555,R2,fastTurn,bright,Acer Predator PH315-55,oneeuro,"{""minCutoff"":0.00625,""beta"":30,""dCutoff"":1}",678,,21,0.024474604579487844,0.07948193277313628
+R2-fastTurn-dim-acerpredatorph31555,R2,fastTurn,dim,Acer Predator PH315-55,raw,{},641,,0,0.013901680812358508,
+R2-fastTurn-dim-acerpredatorph31555,R2,fastTurn,dim,Acer Predator PH315-55,ema0.2,"{""alpha"":0.2}",641,,54,0.060257510088368375,0.03046356932159585
+R2-fastTurn-dim-acerpredatorph31555,R2,fastTurn,dim,Acer Predator PH315-55,ema0.3,"{""alpha"":0.3}",641,,31,0.03584677812465086,0.03409616519178421
+R2-fastTurn-dim-acerpredatorph31555,R2,fastTurn,dim,Acer Predator PH315-55,ema0.5,"{""alpha"":0.5}",641,,10,0.015810341791957453,0.019650147492531345
+R2-fastTurn-dim-acerpredatorph31555,R2,fastTurn,dim,Acer Predator PH315-55,ema0.7,"{""alpha"":0.7}",641,,3,0.01008406211693585,0.022297640118058473
+R2-fastTurn-dim-acerpredatorph31555,R2,fastTurn,dim,Acer Predator PH315-55,ema0.9,"{""alpha"":0.9}",641,,0,0.012397815836753133,0.024190265486846156
+R2-fastTurn-dim-acerpredatorph31555,R2,fastTurn,dim,Acer Predator PH315-55,oneeuro,"{""minCutoff"":0.00625,""beta"":30,""dCutoff"":1}",641,,14,0.027411345263669933,0.0729364306785302
+R2-slowTurn-bright-acerpredatorph31555,R2,slowTurn,bright,Acer Predator PH315-55,raw,{},694,,0,0.003954854370319032,
+R2-slowTurn-bright-acerpredatorph31555,R2,slowTurn,bright,Acer Predator PH315-55,ema0.2,"{""alpha"":0.2}",694,,54,0.023177500626192952,0.023329411764668122
+R2-slowTurn-bright-acerpredatorph31555,R2,slowTurn,bright,Acer Predator PH315-55,ema0.3,"{""alpha"":0.3}",694,,32,0.013619742951564866,0.033008755129956206
+R2-slowTurn-bright-acerpredatorph31555,R2,slowTurn,bright,Acer Predator PH315-55,ema0.5,"{""alpha"":0.5}",694,,11,0.005906943665648433,0.022812311901565727
+R2-slowTurn-bright-acerpredatorph31555,R2,slowTurn,bright,Acer Predator PH315-55,ema0.7,"{""alpha"":0.7}",694,,4,0.0031058231438921887,0.03243734610121106
+R2-slowTurn-bright-acerpredatorph31555,R2,slowTurn,bright,Acer Predator PH315-55,ema0.9,"{""alpha"":0.9}",694,,1,0.003479660592624787,0.03128632010956671
+R2-slowTurn-bright-acerpredatorph31555,R2,slowTurn,bright,Acer Predator PH315-55,oneeuro,"{""minCutoff"":0.00625,""beta"":30,""dCutoff"":1}",694,,30,0.016842436910319156,0.07748276333783126
+R2-slowTurn-dim-acerpredatorph31555,R2,slowTurn,dim,Acer Predator PH315-55,raw,{},702,,0,0.002739270985159862,
+R2-slowTurn-dim-acerpredatorph31555,R2,slowTurn,dim,Acer Predator PH315-55,ema0.2,"{""alpha"":0.2}",702,,53,0.016305313866638162,0.03874308943084686
+R2-slowTurn-dim-acerpredatorph31555,R2,slowTurn,dim,Acer Predator PH315-55,ema0.3,"{""alpha"":0.3}",702,,31,0.009663297656811452,0.025051355013545315
+R2-slowTurn-dim-acerpredatorph31555,R2,slowTurn,dim,Acer Predator PH315-55,ema0.5,"{""alpha"":0.5}",702,,12,0.004275039467873877,0.020638075880683043
+R2-slowTurn-dim-acerpredatorph31555,R2,slowTurn,dim,Acer Predator PH315-55,ema0.7,"{""alpha"":0.7}",702,,4,0.0023143013655921546,0.029598373983799196
+R2-slowTurn-dim-acerpredatorph31555,R2,slowTurn,dim,Acer Predator PH315-55,ema0.9,"{""alpha"":0.9}",702,,1,0.00242917729232869,0.02666626016260736
+R2-slowTurn-dim-acerpredatorph31555,R2,slowTurn,dim,Acer Predator PH315-55,oneeuro,"{""minCutoff"":0.00625,""beta"":30,""dCutoff"":1}",702,,36,0.014149428488029315,0.08837533875343376
+R2-still-bright-acerpredatorph31555,R2,still,bright,Acer Predator PH315-55,raw,{},701,0.0008784414760977334,,,
+R2-still-bright-acerpredatorph31555,R2,still,bright,Acer Predator PH315-55,ema0.2,"{""alpha"":0.2}",701,0.0008380193720698853,,,0.03202056833561689
+R2-still-bright-acerpredatorph31555,R2,still,bright,Acer Predator PH315-55,ema0.3,"{""alpha"":0.3}",701,0.0008541228786661944,,,0.021110960757705247
+R2-still-bright-acerpredatorph31555,R2,still,bright,Acer Predator PH315-55,ema0.5,"{""alpha"":0.5}",701,0.0008666012886813944,,,0.02582963464137892
+R2-still-bright-acerpredatorph31555,R2,still,bright,Acer Predator PH315-55,ema0.7,"{""alpha"":0.7}",701,0.0008726126999201053,,,0.025848173206963188
+R2-still-bright-acerpredatorph31555,R2,still,bright,Acer Predator PH315-55,ema0.9,"{""alpha"":0.9}",701,0.0008766830397388682,,,0.03172016238162288
+R2-still-bright-acerpredatorph31555,R2,still,bright,Acer Predator PH315-55,oneeuro,"{""minCutoff"":0.00625,""beta"":30,""dCutoff"":1}",701,0.0008224076425579585,,,0.07203883626514626
+R2-still-dim-acerpredatorph31555,R2,still,dim,Acer Predator PH315-55,raw,{},690,0.0009806889078613976,,,
+R2-still-dim-acerpredatorph31555,R2,still,dim,Acer Predator PH315-55,ema0.2,"{""alpha"":0.2}",690,0.0008845516000688447,,,0.025400552486232266
+R2-still-dim-acerpredatorph31555,R2,still,dim,Acer Predator PH315-55,ema0.3,"{""alpha"":0.3}",690,0.0009210099994809347,,,0.039224033149185836
+R2-still-dim-acerpredatorph31555,R2,still,dim,Acer Predator PH315-55,ema0.5,"{""alpha"":0.5}",690,0.0009528695649814023,,,0.05074019337015022
+R2-still-dim-acerpredatorph31555,R2,still,dim,Acer Predator PH315-55,ema0.7,"{""alpha"":0.7}",690,0.0009679279661314254,,,0.03333370165748008
+R2-still-dim-acerpredatorph31555,R2,still,dim,Acer Predator PH315-55,ema0.9,"{""alpha"":0.9}",690,0.0009770744901916584,,,0.024519198895001527
+R2-still-dim-acerpredatorph31555,R2,still,dim,Acer Predator PH315-55,oneeuro,"{""minCutoff"":0.00625,""beta"":30,""dCutoff"":1}",690,0.000832784913432159,,,0.12611781767954405
+R2-talking-bright-acerpredatorph31555,R2,talking,bright,Acer Predator PH315-55,raw,{},703,,0,0.0028386002559944996,
+R2-talking-bright-acerpredatorph31555,R2,talking,bright,Acer Predator PH315-55,ema0.2,"{""alpha"":0.2}",703,,50,0.018042289403301697,0.030845074223985004
+R2-talking-bright-acerpredatorph31555,R2,talking,bright,Acer Predator PH315-55,ema0.3,"{""alpha"":0.3}",703,,29,0.010853018761005447,0.031144939271302144
+R2-talking-bright-acerpredatorph31555,R2,talking,bright,Acer Predator PH315-55,ema0.5,"{""alpha"":0.5}",703,,11,0.0047474203406259905,0.03302577597841609
+R2-talking-bright-acerpredatorph31555,R2,talking,bright,Acer Predator PH315-55,ema0.7,"{""alpha"":0.7}",703,,4,0.002392816885766292,0.04070377867747538
+R2-talking-bright-acerpredatorph31555,R2,talking,bright,Acer Predator PH315-55,ema0.9,"{""alpha"":0.9}",703,,1,0.0025077375044855288,0.03465668016187416
+R2-talking-bright-acerpredatorph31555,R2,talking,bright,Acer Predator PH315-55,oneeuro,"{""minCutoff"":0.00625,""beta"":30,""dCutoff"":1}",703,,36,0.01514690123615743,0.12232213225358836
+R2-talking-dim-acerpredatorph31555,R2,talking,dim,Acer Predator PH315-55,raw,{},705,,0,0.0037447309154905305,
+R2-talking-dim-acerpredatorph31555,R2,talking,dim,Acer Predator PH315-55,ema0.2,"{""alpha"":0.2}",705,,50,0.022628188999491147,0.03456029609696264
+R2-talking-dim-acerpredatorph31555,R2,talking,dim,Acer Predator PH315-55,ema0.3,"{""alpha"":0.3}",705,,30,0.01356866733540958,0.04664818304165291
+R2-talking-dim-acerpredatorph31555,R2,talking,dim,Acer Predator PH315-55,ema0.5,"{""alpha"":0.5}",705,,11,0.005947093084176909,0.029958681022887172
+R2-talking-dim-acerpredatorph31555,R2,talking,dim,Acer Predator PH315-55,ema0.7,"{""alpha"":0.7}",705,,4,0.0030908264256665563,0.039430551817018634
+R2-talking-dim-acerpredatorph31555,R2,talking,dim,Acer Predator PH315-55,ema0.9,"{""alpha"":0.9}",705,,1,0.0033081232930391403,0.03685679676967244
+R2-talking-dim-acerpredatorph31555,R2,talking,dim,Acer Predator PH315-55,oneeuro,"{""minCutoff"":0.00625,""beta"":30,""dCutoff"":1}",705,,28,0.015557147629711087,0.07133122476443042
+R3-fastTurn-bright-LORENZ,R3,fastTurn,bright,LORENZ,raw,{},984,,0,0.01644868310230306,
+R3-fastTurn-bright-LORENZ,R3,fastTurn,bright,LORENZ,ema0.2,"{""alpha"":0.2}",984,,36,0.06287323680925865,0.026638684719499497
+R3-fastTurn-bright-LORENZ,R3,fastTurn,bright,LORENZ,ema0.3,"{""alpha"":0.3}",984,,18,0.036581907918841194,0.03572466150876564
+R3-fastTurn-bright-LORENZ,R3,fastTurn,bright,LORENZ,ema0.5,"{""alpha"":0.5}",984,,6,0.01563673799673887,0.03572582205027314
+R3-fastTurn-bright-LORENZ,R3,fastTurn,bright,LORENZ,ema0.7,"{""alpha"":0.7}",984,,2,0.01097107444466991,0.03419100580272656
+R3-fastTurn-bright-LORENZ,R3,fastTurn,bright,LORENZ,ema0.9,"{""alpha"":0.9}",984,,0,0.0147360581127029,0.03266015473881817
+R3-fastTurn-bright-LORENZ,R3,fastTurn,bright,LORENZ,oneeuro,"{""minCutoff"":0.00625,""beta"":30,""dCutoff"":1}",984,,5,0.02229034927314686,0.11458172147006944
+R3-fastTurn-dim-LORENZ,R3,fastTurn,dim,LORENZ,raw,{},1019,,0,0.01382127223678853,
+R3-fastTurn-dim-LORENZ,R3,fastTurn,dim,LORENZ,ema0.2,"{""alpha"":0.2}",1019,,32,0.05274643148328342,0.03160018674137222
+R3-fastTurn-dim-LORENZ,R3,fastTurn,dim,LORENZ,ema0.3,"{""alpha"":0.3}",1019,,17,0.03102530525408898,0.031883846872221656
+R3-fastTurn-dim-LORENZ,R3,fastTurn,dim,LORENZ,ema0.5,"{""alpha"":0.5}",1019,,6,0.013445856141124448,0.03752847805782803
+R3-fastTurn-dim-LORENZ,R3,fastTurn,dim,LORENZ,ema0.7,"{""alpha"":0.7}",1019,,2,0.009225146201390231,0.03027357609711464
+R3-fastTurn-dim-LORENZ,R3,fastTurn,dim,LORENZ,ema0.9,"{""alpha"":0.9}",1019,,0,0.012364486595811353,0.028151260504257387
+R3-fastTurn-dim-LORENZ,R3,fastTurn,dim,LORENZ,oneeuro,"{""minCutoff"":0.00625,""beta"":30,""dCutoff"":1}",1019,,5,0.020750128244988557,0.10519813258643909
+R3-slowTurn-bright-LORENZ,R3,slowTurn,bright,LORENZ,raw,{},982,,0,0.004024645673423016,
+R3-slowTurn-bright-LORENZ,R3,slowTurn,bright,LORENZ,ema0.2,"{""alpha"":0.2}",982,,37,0.01893123332232873,0.044908349514609425
+R3-slowTurn-bright-LORENZ,R3,slowTurn,bright,LORENZ,ema0.3,"{""alpha"":0.3}",982,,19,0.011116070812732082,0.02902893203868586
+R3-slowTurn-bright-LORENZ,R3,slowTurn,bright,LORENZ,ema0.5,"{""alpha"":0.5}",982,,7,0.0047984846953009475,0.6996514563107181
+R3-slowTurn-bright-LORENZ,R3,slowTurn,bright,LORENZ,ema0.7,"{""alpha"":0.7}",982,,3,0.002682952922850149,0.03517155339817055
+R3-slowTurn-bright-LORENZ,R3,slowTurn,bright,LORENZ,ema0.9,"{""alpha"":0.9}",982,,0,0.0035373582045155547,0.027732038834872283
+R3-slowTurn-bright-LORENZ,R3,slowTurn,bright,LORENZ,oneeuro,"{""minCutoff"":0.00625,""beta"":30,""dCutoff"":1}",982,,15,0.012293530023390774,0.08583776699039307
+R3-slowTurn-dim-LORENZ,R3,slowTurn,dim,LORENZ,raw,{},928,,0,0.0065933534069867955,
+R3-slowTurn-dim-LORENZ,R3,slowTurn,dim,LORENZ,ema0.2,"{""alpha"":0.2}",928,,40,0.028506830789531704,0.02743244626417194
+R3-slowTurn-dim-LORENZ,R3,slowTurn,dim,LORENZ,ema0.3,"{""alpha"":0.3}",928,,20,0.01674839454716868,0.04106653019443874
+R3-slowTurn-dim-LORENZ,R3,slowTurn,dim,LORENZ,ema0.5,"{""alpha"":0.5}",928,,8,0.007242444128415471,0.05017635619252688
+R3-slowTurn-dim-LORENZ,R3,slowTurn,dim,LORENZ,ema0.7,"{""alpha"":0.7}",928,,3,0.004380449586224854,0.027558444216914744
+R3-slowTurn-dim-LORENZ,R3,slowTurn,dim,LORENZ,ema0.9,"{""alpha"":0.9}",928,,0,0.005848501611371767,0.03918341862853787
+R3-slowTurn-dim-LORENZ,R3,slowTurn,dim,LORENZ,oneeuro,"{""minCutoff"":0.00625,""beta"":30,""dCutoff"":1}",928,,12,0.01481807569718269,0.08019692937554637
+R3-still-bright-LORENZ,R3,still,bright,LORENZ,raw,{},950,0.00037579163430084654,,,
+R3-still-bright-LORENZ,R3,still,bright,LORENZ,ema0.2,"{""alpha"":0.2}",950,0.0003587794407466178,,,0.030956400000104623
+R3-still-bright-LORENZ,R3,still,bright,LORENZ,ema0.3,"{""alpha"":0.3}",950,0.0003641514950011591,,,0.025016899999871386
+R3-still-bright-LORENZ,R3,still,bright,LORENZ,ema0.5,"{""alpha"":0.5}",950,0.00036940950299106396,,,0.023560900000018592
+R3-still-bright-LORENZ,R3,still,bright,LORENZ,ema0.7,"{""alpha"":0.7}",950,0.00037239446611996013,,,0.025172700000046462
+R3-still-bright-LORENZ,R3,still,bright,LORENZ,ema0.9,"{""alpha"":0.9}",950,0.0003746516620396667,,,0.03763470000006782
+R3-still-bright-LORENZ,R3,still,bright,LORENZ,oneeuro,"{""minCutoff"":0.00625,""beta"":30,""dCutoff"":1}",950,0.0003517191492810642,,,0.08944159999999102
+R3-still-dim-LORENZ,R3,still,dim,LORENZ,raw,{},1016,0.00045359719500084503,,,
+R3-still-dim-LORENZ,R3,still,dim,LORENZ,ema0.2,"{""alpha"":0.2}",1016,0.0003990708410859838,,,0.058159887535203125
+R3-still-dim-LORENZ,R3,still,dim,LORENZ,ema0.3,"{""alpha"":0.3}",1016,0.00041521615764760514,,,0.02380224929715341
+R3-still-dim-LORENZ,R3,still,dim,LORENZ,ema0.5,"{""alpha"":0.5}",1016,0.0004336220140090595,,,0.025734301780755506
+R3-still-dim-LORENZ,R3,still,dim,LORENZ,ema0.7,"{""alpha"":0.7}",1016,0.0004436983132915837,,,0.03631443298980446
+R3-still-dim-LORENZ,R3,still,dim,LORENZ,ema0.9,"{""alpha"":0.9}",1016,0.00045051644879076126,,,0.03460918462978262
+R3-still-dim-LORENZ,R3,still,dim,LORENZ,oneeuro,"{""minCutoff"":0.00625,""beta"":30,""dCutoff"":1}",1016,0.00035047293935322194,,,0.07212764761007537
+R3-talking-bright-LORENZ,R3,talking,bright,LORENZ,raw,{},973,,0,0.004406104852867567,
+R3-talking-bright-LORENZ,R3,talking,bright,LORENZ,ema0.2,"{""alpha"":0.2}",973,,36,0.021606501384054268,0.028246568627575613
+R3-talking-bright-LORENZ,R3,talking,bright,LORENZ,ema0.3,"{""alpha"":0.3}",973,,20,0.012790284787985043,0.040376666666727
+R3-talking-bright-LORENZ,R3,talking,bright,LORENZ,ema0.5,"{""alpha"":0.5}",973,,8,0.005525626742272405,0.7089723529408837
+R3-talking-bright-LORENZ,R3,talking,bright,LORENZ,ema0.7,"{""alpha"":0.7}",973,,3,0.003038856517130961,0.026992647058525072
+R3-talking-bright-LORENZ,R3,talking,bright,LORENZ,ema0.9,"{""alpha"":0.9}",973,,1,0.003862561037302747,0.032763529411921115
+R3-talking-bright-LORENZ,R3,talking,bright,LORENZ,oneeuro,"{""minCutoff"":0.00625,""beta"":30,""dCutoff"":1}",973,,19,0.014487407021542269,0.06861176470556529
+R3-talking-dim-LORENZ,R3,talking,dim,LORENZ,raw,{},993,,0,0.0021030221016975557,
+R3-talking-dim-LORENZ,R3,talking,dim,LORENZ,ema0.2,"{""alpha"":0.2}",993,,35,0.012392834974762354,0.028968133971456585
+R3-talking-dim-LORENZ,R3,talking,dim,LORENZ,ema0.3,"{""alpha"":0.3}",993,,20,0.007382490800863911,0.03254162679450324
+R3-talking-dim-LORENZ,R3,talking,dim,LORENZ,ema0.5,"{""alpha"":0.5}",993,,8,0.003221908041534465,0.03310133971274735
+R3-talking-dim-LORENZ,R3,talking,dim,LORENZ,ema0.7,"{""alpha"":0.7}",993,,3,0.001622291050744613,0.03361693779921491
+R3-talking-dim-LORENZ,R3,talking,dim,LORENZ,ema0.9,"{""alpha"":0.9}",993,,1,0.0018331860140484034,0.035682775119640395
+R3-talking-dim-LORENZ,R3,talking,dim,LORENZ,oneeuro,"{""minCutoff"":0.00625,""beta"":30,""dCutoff"":1}",993,,29,0.011701379047727254,0.07230564593312411
