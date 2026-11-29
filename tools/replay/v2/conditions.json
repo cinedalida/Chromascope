@@ -1,0 +1,6 @@
+{
+  "conditions": [
+    { "name": "ema0.5", "type": "ema", "params": { "alpha": 0.5 } },
+    { "name": "oneeuro", "type": "oneeuro", "params": "tuned" }
+  ]
+}
