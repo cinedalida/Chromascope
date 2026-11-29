@@ -1,47 +1,56 @@
-# Vitest output for the AR smoothing tests (npm test), run 2026-11-25T02:18:33Z on branch se2/ar-smoothing at 72f88bb plus uncommitted Phase 8 tests
+# Vitest output for the AR smoothing tests (npm test), run 2026-11-29T16:49:13Z on branch se2/ar-smoothing at d27b7e7
 
  RUN  v5.1.1 C:/Users/cine/Documents/cine/projects/Chromascope/frontend
 
- ✓ src/utils/smoothing/__tests__/createSmoother.test.js > TC-U8: no type gives the EMA with alpha 0.5, and no warning 75ms
- ✓ src/utils/smoothing/__tests__/createSmoother.test.js > TC-U8: 'oneeuro' gives the One Euro smoother with the given params 36ms
- ✓ src/utils/smoothing/__tests__/createSmoother.test.js > TC-U8: an unknown type gives the EMA plus one console warning 9ms
- ✓ ../tools/replay/__tests__/metrics.test.js > TC-M1 > a perfectly still clip has jitter 0 499ms
- ✓ ../tools/replay/__tests__/metrics.test.js > TC-M1 > a signal delayed by exactly 0 ms gives that lag (+/- 1 ms) 876ms
- ✓ src/utils/smoothing/__tests__/ema.golden.test.js > fixture stream > is deterministic and has the expected shape 1518ms
- ✓ ../tools/replay/__tests__/metrics.test.js > TC-M1 > a signal delayed by exactly 50 ms gives that lag (+/- 1 ms) 362ms
- ✓ src/utils/smoothing/__tests__/emaSmoother.test.js > TC-U1: EmaSmoother (alpha 0.5) matches the golden output exactly 1744ms
- ✓ ../tools/replay/__tests__/metrics.test.js > TC-M1 > a signal delayed by exactly 137 ms gives that lag (+/- 1 ms) 450ms
- ✓ ../tools/replay/__tests__/metrics.test.js > TC-M1 > lag is measured in 2D: movement on one axis only still gives the full delay 645ms
- ✓ ../tools/replay/__tests__/metrics.test.js > TC-M1 > a faceless frame splits the signal into runs 24ms
- ✓ ../tools/replay/__tests__/metrics.test.js > TC-M1 > tracking error is 0 when the smoothed signal equals the centered average (linear motion) 95ms
- ✓ ../tools/replay/__tests__/replay.test.js > TC-I1 > replaying the same clips twice gives an identical CSV 2402ms
- ✓ ../tools/replay/__tests__/metrics.test.js > Wilcoxon signed-rank (checked against scipy.stats.wilcoxon) > exact test, no ties 13ms
- ✓ ../tools/replay/__tests__/metrics.test.js > Wilcoxon signed-rank (checked against scipy.stats.wilcoxon) > normal approximation with ties 12ms
- ✓ ../tools/replay/__tests__/metrics.test.js > Wilcoxon signed-rank (checked against scipy.stats.wilcoxon) > fewer than 8 non-zero pairs gives no p-value 1ms
+ ✓ src/utils/smoothing/__tests__/createSmoother.test.js > TC-U8: no type gives the EMA with alpha 0.5, and no warning 4ms
+ ✓ src/utils/smoothing/__tests__/createSmoother.test.js > TC-U8: 'oneeuro' gives the One Euro smoother with the given params 1ms
+ ✓ src/utils/smoothing/__tests__/createSmoother.test.js > TC-U8: an unknown type gives the EMA plus one console warning 1ms
+ ✓ ../tools/replay/__tests__/metrics.test.js > TC-M1 > a perfectly still clip has jitter 0 44ms
+ ✓ ../tools/replay/__tests__/metrics.test.js > TC-M1 > a signal delayed by exactly 0 ms gives that lag (+/- 1 ms) 96ms
+ ✓ src/utils/smoothing/__tests__/ema.golden.test.js > fixture stream > is deterministic and has the expected shape 181ms
+ ✓ src/utils/smoothing/__tests__/emaSmoother.test.js > TC-U1: EmaSmoother (alpha 0.5) matches the golden output exactly 205ms
+ ✓ ../tools/replay/__tests__/metrics.test.js > TC-M1 > a signal delayed by exactly 50 ms gives that lag (+/- 1 ms) 38ms
+ ✓ ../tools/replay/__tests__/metrics.test.js > TC-M1 > a signal delayed by exactly 137 ms gives that lag (+/- 1 ms) 35ms
+ ✓ ../tools/replay/__tests__/metrics.test.js > TC-M1 > lag is measured in 2D: movement on one axis only still gives the full delay 32ms
+ ✓ ../tools/replay/__tests__/metrics.test.js > TC-M1 > a faceless frame splits the signal into runs 2ms
+ ✓ ../tools/replay/__tests__/metrics.test.js > TC-M1 > tracking error is 0 when the smoothed signal equals the centered average (linear motion) 8ms
+ ✓ ../tools/replay/__tests__/metrics.test.js > Wilcoxon signed-rank (checked against scipy.stats.wilcoxon) > exact test, no ties 1ms
+ ✓ ../tools/replay/__tests__/metrics.test.js > Wilcoxon signed-rank (checked against scipy.stats.wilcoxon) > normal approximation with ties 0ms
+ ✓ ../tools/replay/__tests__/metrics.test.js > Wilcoxon signed-rank (checked against scipy.stats.wilcoxon) > fewer than 8 non-zero pairs gives no p-value 0ms
+ ✓ src/utils/smoothing/__tests__/smoothers.test.js > EMA (alpha 0.5) > TC-U2: constant input gives a constant output 291ms
+ ✓ ../tools/replay/__tests__/replay.test.js > TC-I1 > replaying the same clips twice gives an identical CSV 256ms
  ✓ src/utils/smoothing/__tests__/ema.golden.test.js > fixture stream > seeded PRNG gives the same sequence for the same seed 1ms
- ✓ src/utils/smoothing/__tests__/ema.golden.test.js > EMA golden output > golden file matches its recorded settings 6ms
- ✓ src/utils/smoothing/__tests__/ema.golden.test.js > EMA golden output > TC-U1: smoothLandmarks (alpha 0.5) matches the golden output exactly 1514ms
- ✓ src/utils/smoothing/__tests__/smoothers.test.js > EMA (alpha 0.5) > TC-U2: constant input gives a constant output 3185ms
- ✓ src/utils/smoothing/__tests__/ema.golden.test.js > EMA golden output > first golden frame equals the raw first frame 57ms
- ✓ ../tools/replay/__tests__/replay.test.js > TC-I1 > without --timing, msPerFrame is empty; jitter only on still clips, lag and tracking error on the rest 555ms
- ✓ src/utils/smoothing/__tests__/smoothers.test.js > EMA (alpha 0.5) > TC-U3: the first frame passes through unchanged 46ms
- ✓ src/utils/smoothing/__tests__/smoothers.test.js > EMA (alpha 0.5) > TC-U4: after reset(), the next output equals the new raw frame 27ms
- ✓ src/utils/smoothing/__tests__/smoothers.test.js > EMA (alpha 0.5) > TC-U5: 478 x 3 in gives 478 x 3 out, no NaN, a new array every frame 326ms
- ✓ ../tools/replay/__tests__/replay.test.js > TC-I1 > the CSV round-trips through the summary step 387ms
- ✓ ../tools/replay/__tests__/replay.test.js > TC-I1 > tuning refuses any clip that is not R1 13ms
- ✓ ../tools/replay/__tests__/replay.test.js > TC-I1 > a malformed clip is rejected with its name 4ms
- ✓ src/utils/smoothing/__tests__/smoothers.test.js > EMA (alpha 0.5) > TC-U7: uneven, repeated, negative and NaN timestamps give no NaN, Infinity or jumps 2473ms
- ✓ src/utils/smoothing/__tests__/smoothers.test.js > One Euro (1, 0.01, 1) > TC-U2: constant input gives a constant output 1224ms
- ✓ src/utils/smoothing/__tests__/smoothers.test.js > One Euro (1, 0.01, 1) > TC-U3: the first frame passes through unchanged 11ms
- ✓ src/utils/smoothing/__tests__/smoothers.test.js > One Euro (1, 0.01, 1) > TC-U4: after reset(), the next output equals the new raw frame 9ms
- ✓ src/utils/smoothing/__tests__/smoothers.test.js > One Euro (1, 0.01, 1) > TC-U5: 478 x 3 in gives 478 x 3 out, no NaN, a new array every frame 301ms
- ✓ src/utils/smoothing/__tests__/smoothers.test.js > One Euro (1, 0.01, 1) > TC-U7: uneven, repeated, negative and NaN timestamps give no NaN, Infinity or jumps 1466ms
- ✓ src/components/ar-tryon/__tests__/AROverlayCanvas.test.js > TC-I2 > EMA (default): renders without errors, smooths, draws, and resets when the face is lost 246ms
- ✓ src/components/ar-tryon/__tests__/AROverlayCanvas.test.js > TC-I2 > One Euro (?smoother=oneeuro): renders without errors and matches the smoother fed the same timestamps 75ms
- ✓ src/utils/smoothing/__tests__/smoothers.test.js > TC-U6: One Euro with beta = 0 equals a fixed low-pass filter at minCutoff 4750ms
+ ✓ src/utils/smoothing/__tests__/ema.golden.test.js > EMA golden output > golden file matches its recorded settings 0ms
+ ✓ src/utils/smoothing/__tests__/ema.golden.test.js > EMA golden output > TC-U1: smoothLandmarks (alpha 0.5) matches the golden output exactly 125ms
+ ✓ src/utils/smoothing/__tests__/ema.golden.test.js > EMA golden output > first golden frame equals the raw first frame 8ms
+ ✓ ../tools/replay/__tests__/replay.test.js > TC-I1 > without --timing, msPerFrame is empty; jitter only on still clips, lag and tracking error on the rest 78ms
+ ✓ ../tools/replay/__tests__/replay.test.js > TC-I1 > the CSV round-trips through the summary step 56ms
+ ✓ ../tools/replay/__tests__/replay.test.js > TC-I1 > tuning refuses any clip that is not R1 1ms
+ ✓ ../tools/replay/__tests__/replay.test.js > TC-I1 > a malformed clip is rejected with its name 0ms
+ ✓ src/utils/smoothing/__tests__/smoothers.test.js > EMA (alpha 0.5) > TC-U3: the first frame passes through unchanged 3ms
+ ✓ src/utils/smoothing/__tests__/smoothers.test.js > EMA (alpha 0.5) > TC-U4: after reset(), the next output equals the new raw frame 2ms
+ ✓ src/utils/smoothing/__tests__/smoothers.test.js > EMA (alpha 0.5) > TC-U5: 478 x 3 in gives 478 x 3 out, no NaN, a new array every frame 45ms
+ ✓ src/utils/smoothing/__tests__/smoothers.test.js > EMA (alpha 0.5) > TC-U7: uneven, repeated, negative and NaN timestamps give no NaN, Infinity or jumps 144ms
+ ✓ src/utils/smoothing/__tests__/smoothers.test.js > One Euro (1, 0.01, 1) > TC-U2: constant input gives a constant output 129ms
+ ✓ src/utils/smoothing/__tests__/smoothers.test.js > One Euro (1, 0.01, 1) > TC-U3: the first frame passes through unchanged 2ms
+ ✓ src/utils/smoothing/__tests__/smoothers.test.js > One Euro (1, 0.01, 1) > TC-U4: after reset(), the next output equals the new raw frame 2ms
+ ✓ src/utils/smoothing/__tests__/smoothers.test.js > One Euro (1, 0.01, 1) > TC-U5: 478 x 3 in gives 478 x 3 out, no NaN, a new array every frame 34ms
+ ✓ src/utils/smoothing/__tests__/smoothers.test.js > One Euro (1, 0.01, 1) > TC-U7: uneven, repeated, negative and NaN timestamps give no NaN, Infinity or jumps 133ms
+ ✓ ../tools/replay/__tests__/tuneV2.test.js > v2 selection rule > a setting that is not worse than EMA anywhere qualifies 3ms
+ ✓ ../tools/replay/__tests__/tuneV2.test.js > v2 selection rule > a setting that wins on most scenarios but lags more on talking is rejected 0ms
+ ✓ ../tools/replay/__tests__/tuneV2.test.js > v2 selection rule > a setting with higher tracking error is rejected 0ms
+ ✓ ../tools/replay/__tests__/tuneV2.test.js > v2 selection rule > a missing lag value never qualifies 0ms
+ ✓ ../tools/replay/__tests__/tuneV2.test.js > v2 selection rule > picks the lowest still jitter among qualifying settings, ties go to the earlier one 0ms
+ ✓ ../tools/replay/__tests__/tuneV2.test.js > v2 selection rule > reports none qualified 0ms
+ ✓ ../tools/replay/__tests__/tuneV2.test.js > v2 selection rule > chooses nothing when no qualifying setting beats EMA's still jitter 0ms
+ ✓ ../tools/replay/__tests__/tuneV2.test.js > v2 tuning uses R1 clips only > R2 clips mixed into the folder are ignored, and the result lists only R1 clips 887ms
+ ✓ ../tools/replay/__tests__/tuneV2.test.js > v2 tuning uses R1 clips only > refuses to run without every R1 movement scenario 1ms
+ ✓ src/components/ar-tryon/__tests__/AROverlayCanvas.test.js > TC-I2 > EMA (default): renders without errors, smooths, draws, and resets when the face is lost 28ms
+ ✓ src/components/ar-tryon/__tests__/AROverlayCanvas.test.js > TC-I2 > One Euro (?smoother=oneeuro): renders without errors and matches the smoother fed the same timestamps 9ms
+ ✓ src/utils/smoothing/__tests__/smoothers.test.js > TC-U6: One Euro with beta = 0 equals a fixed low-pass filter at minCutoff 511ms
 
- Test Files  7 passed (7)
-      Tests  37 passed (37)
-   Start at  10:18:36
-   Duration  17.05s (tests 63%, environment 20%, import 11%, transform 4%, worker 1%)
+ Test Files  8 passed (8)
+      Tests  46 passed (46)
+   Start at  00:49:15
+   Duration  1.53s (tests 66%, environment 20%, import 10%, transform 3%, worker 1%)
 

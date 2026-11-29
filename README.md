@@ -369,9 +369,14 @@ The two `ml/weights/` files come from the Google Drive folder in [ML Configurati
 
 ---
 
-## 12. AR Performance Readout (Planned)
+## 12. AR Performance Readout
 
-An on-screen FPS / latency readout for the AR try-on (`frontend/src/utils/perfMeter.js` and `frontend/src/components/ar-tryon/PerfOverlay.jsx`, enabled with `/ar-tryon?perf=1`) is planned but **not implemented yet**.
+An on-screen FPS / latency readout for the AR try-on (`frontend/src/components/ar-tryon/PerfStatsBadge.jsx`, numbers from `frontend/src/hooks/usePerfStats.js`). Turn it on with the pulse icon (**Performance stats**) in the try-on toolbar, or with **Show performance stats (FPS)** on the Profile page; both change the same setting.
+
+- **Live**: FPS and latency over the last second.
+- **30 s average**: starts at the first frame with a face and then stays fixed. Shows average FPS and latency, then median FPS, smoothing time per frame (mean and 95th percentile) and the share of frames with a face.
+- **Smoother**: the active landmark smoother and its settings (see [AR Smoothing Experiment](#16-ar-smoothing-experiment)).
+- **Download log** (dev builds only): once the 30 s average is ready, saves it as JSON in the browser. Nothing is sent over the network.
 
 ---
 
@@ -418,7 +423,7 @@ The smoother sits behind one interface (`frontend/src/utils/smoothing/`) and is 
 | ------- | ------- | ------ |
 | `smoother` | `ema` or `oneeuro` | Picks the strategy. Default `ema`. |
 | `alpha` | `0.3` | EMA alpha, in (0, 1]. Default `0.5`. |
-| `minCutoff`, `beta`, `dCutoff` | `1`, `10`, `1` | One Euro settings (Hz, normalized units per second, Hz). Defaults are in `smootherConfig.js`. |
+| `minCutoff`, `beta`, `dCutoff` | `1`, `10`, `1` | One Euro settings (Hz, normalized units per second, Hz). Defaults are in `smootherConfig.js`: the values from the planned R1 tuning (`0.00625`, `30`, `1`). |
 
 Example: `/ar-tryon?smoother=oneeuro`. A bad value falls back to its default with a console warning. With the performance readout on, a `Smoother:` line shows which mode is running, and after 30 seconds the readout adds median FPS and the smoothing time per frame (mean and 95th percentile).
 
@@ -429,7 +434,7 @@ The recorder saves raw landmark **coordinates** only, never images or video, and
 1. `cd frontend && npm run dev`, then open `http://localhost:5173/dev/ar-page` (no sign-in) and click **Start Try-On Now**.
 2. Click **Record landmarks (dev)** (bottom right). Set Researcher (R1, R2, R3), Scenario (still, slowTurn, fastTurn, talking), Lighting (bright, dim) and Device. Leave Clip ID empty to use the suggested one.
 3. Press **Record**: a 3-second countdown, then 10 seconds of recording. The clip downloads as `<clipId>.json`.
-4. Move clips into `data/recordings/` at the repository root. That folder is git-ignored: face geometry is biometric data and is never committed.
+4. Move clips into `data/recordings/` at the repository root, directly in that folder: the scripts do not read subfolders. That folder is git-ignored: face geometry is biometric data and is never committed. Clips kept apart from the main data set (the exploratory phone clips) go in a subfolder, `data/recordings/exploratory-phone-checks/`, so the main replay skips them.
 
 ### **Tuning, replay and summary**
 
@@ -448,11 +453,28 @@ node tools/replay/summarize.mjs --results results/results.csv
 
 Without `--timing`, `replay.mjs` leaves `msPerFrame` empty so two runs give byte-identical CSVs; with it, `msPerFrame` is the Node replay time (the in-app readout is the number used for performance targets). Metric definitions (jitter, lag measured in 2D per landmark, tracking error) are documented at the top of `tools/replay/metrics.js`.
 
+**Post-hoc v2 tuning and the phone check (exploratory).** These were added after the main result and are kept apart from it: they write only to `tools/replay/v2/`, `results/v2/` and `results/phone/`.
+
+```bash
+# v2: stricter rule (lag not above EMA 0.5 in each movement scenario, tracking error not above EMA 0.5), R1 only
+node tools/replay/tune_v2.mjs --clips data/recordings
+node tools/replay/replay.mjs --clips data/recordings --conditions tools/replay/v2/conditions.json --out results/v2/results.csv --timing
+node tools/replay/summarize.mjs --results results/v2/results.csv --summary-out results/v2/summary.csv --tradeoff-out results/v2/tradeoff.csv
+
+# Phone clips (R3 only, descriptive): main conditions, then v2
+node tools/replay/replay.mjs --clips data/recordings/exploratory-phone-checks --conditions tools/replay/conditions.json --out results/phone/results.csv --timing
+node tools/replay/summarize.mjs --results results/phone/results.csv --summary-out results/phone/summary.csv --tradeoff-out results/phone/tradeoff.csv
+node tools/replay/replay.mjs --clips data/recordings/exploratory-phone-checks --conditions tools/replay/v2/conditions.json --out results/phone/v2/results.csv --timing
+node tools/replay/summarize.mjs --results results/phone/v2/results.csv --summary-out results/phone/v2/summary.csv --tradeoff-out results/phone/v2/tradeoff.csv
+```
+
+All results, tuned values, test counts and deviations from the plan are collected in `results/REPORT_INPUTS.md`.
+
 ### **Tests**
 
 ```bash
 cd frontend
-npm test            # Vitest: smoother unit tests (TC-U1 to TC-U8), metrics (TC-M1), replay (TC-I1), overlay (TC-I2)
+npm test            # Vitest: smoother unit tests (TC-U1 to TC-U8), metrics (TC-M1), replay (TC-I1), overlay (TC-I2), v2 rule
 npm run test:unit   # the older node:test utility tests
 ```
 
