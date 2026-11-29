@@ -1,0 +1,18 @@
+level,metric,clipId,researcher,scenario,lighting,device,oneEuro,ema05,diff,n,meanDiff,medianDiff,nOneEuroBetter,nTies,wilcoxonP,wilcoxonMethod
+clip,jitter,R3-still-bright-samsunga555g,R3,still,bright,Samsung a55 5g,0.0035313812464846618,0.003419226319862918,0.0001121549266217439,,,,,,,
+clip,jitter,R3-still-dim-samsunga555g,R3,still,dim,Samsung a55 5g,0.0037120183568321126,0.0035988278080569367,0.0001131905487751759,,,,,,,
+clip,lagMs,R3-fastTurn-bright-samsunga555g,R3,fastTurn,bright,Samsung a55 5g,1,62,-61,,,,,,,
+clip,lagMs,R3-fastTurn-dim-samsunga555g,R3,fastTurn,dim,Samsung a55 5g,1,61,-60,,,,,,,
+clip,lagMs,R3-slowTurn-bright-samsunga555g,R3,slowTurn,bright,Samsung a55 5g,4,67,-63,,,,,,,
+clip,lagMs,R3-slowTurn-dim-samsunga555g,R3,slowTurn,dim,Samsung a55 5g,3,66,-63,,,,,,,
+clip,lagMs,R3-talking-bright-samsunga555g,R3,talking,bright,Samsung a55 5g,4,50,-46,,,,,,,
+clip,lagMs,R3-talking-dim-samsunga555g,R3,talking,dim,Samsung a55 5g,5,50,-45,,,,,,,
+clip,trackErr,R3-fastTurn-bright-samsunga555g,R3,fastTurn,bright,Samsung a55 5g,0.057646231565078525,0.1044611791428613,-0.04681494757778277,,,,,,,
+clip,trackErr,R3-fastTurn-dim-samsunga555g,R3,fastTurn,dim,Samsung a55 5g,0.06808531955902801,0.10266553860820295,-0.03458021904917494,,,,,,,
+clip,trackErr,R3-slowTurn-bright-samsunga555g,R3,slowTurn,bright,Samsung a55 5g,0.011637885826060007,0.026155603406283562,-0.014517717580223554,,,,,,,
+clip,trackErr,R3-slowTurn-dim-samsunga555g,R3,slowTurn,dim,Samsung a55 5g,0.009773416720291216,0.022598271323197767,-0.012824854602906551,,,,,,,
+clip,trackErr,R3-talking-bright-samsunga555g,R3,talking,bright,Samsung a55 5g,0.025667040597634194,0.029823074585972074,-0.00415603398833788,,,,,,,
+clip,trackErr,R3-talking-dim-samsunga555g,R3,talking,dim,Samsung a55 5g,0.021828614667528747,0.02197585530029458,-0.00014724063276583266,,,,,,,
+overall,jitter,,,,,,,,,2,0.0001126727376984599,0.0001126727376984599,0,0,,too few paired clips (2 < 8)
+overall,lagMs,,,,,,,,,6,-56.333333333333336,-60.5,6,0,,too few paired clips (6 < 8)
+overall,trackErr,,,,,,,,,6,-0.018840168905198587,-0.013671286091565052,6,0,,too few paired clips (6 < 8)

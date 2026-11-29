@@ -1,0 +1,17 @@
+clipId,researcher,scenario,lighting,device,condition,params,nFrames,jitter,lagMs,trackErr,msPerFrame
+R3-fastTurn-bright-samsunga555g,R3,fastTurn,bright,Samsung a55 5g,ema0.5,"{""alpha"":0.5}",129,,62,0.1044611791428613,0.23169338235294723
+R3-fastTurn-bright-samsunga555g,R3,fastTurn,bright,Samsung a55 5g,oneeuro,"{""minCutoff"":0.0125,""beta"":300,""dCutoff"":1}",129,,1,0.057646231565078525,0.4035786764705817
+R3-fastTurn-dim-samsunga555g,R3,fastTurn,dim,Samsung a55 5g,ema0.5,"{""alpha"":0.5}",129,,61,0.10266553860820295,0.2854817518248067
+R3-fastTurn-dim-samsunga555g,R3,fastTurn,dim,Samsung a55 5g,oneeuro,"{""minCutoff"":0.0125,""beta"":300,""dCutoff"":1}",129,,1,0.06808531955902801,0.96233503649633
+R3-slowTurn-bright-samsunga555g,R3,slowTurn,bright,Samsung a55 5g,ema0.5,"{""alpha"":0.5}",128,,67,0.026155603406283562,0.10514148148149616
+R3-slowTurn-bright-samsunga555g,R3,slowTurn,bright,Samsung a55 5g,oneeuro,"{""minCutoff"":0.0125,""beta"":300,""dCutoff"":1}",128,,4,0.011637885826060007,0.19558592592591728
+R3-slowTurn-dim-samsunga555g,R3,slowTurn,dim,Samsung a55 5g,ema0.5,"{""alpha"":0.5}",130,,66,0.022598271323197767,0.6158445255473618
+R3-slowTurn-dim-samsunga555g,R3,slowTurn,dim,Samsung a55 5g,oneeuro,"{""minCutoff"":0.0125,""beta"":300,""dCutoff"":1}",130,,3,0.009773416720291216,0.23292627737228827
+R3-still-bright-samsunga555g,R3,still,bright,Samsung a55 5g,ema0.5,"{""alpha"":0.5}",125,0.003419226319862918,,,0.06306893939393955
+R3-still-bright-samsunga555g,R3,still,bright,Samsung a55 5g,oneeuro,"{""minCutoff"":0.0125,""beta"":300,""dCutoff"":1}",125,0.0035313812464846618,,,0.238086363636326
+R3-still-dim-samsunga555g,R3,still,dim,Samsung a55 5g,ema0.5,"{""alpha"":0.5}",152,0.0035988278080569367,,,0.1131272151898619
+R3-still-dim-samsunga555g,R3,still,dim,Samsung a55 5g,oneeuro,"{""minCutoff"":0.0125,""beta"":300,""dCutoff"":1}",152,0.0037120183568321126,,,0.11130126582278121
+R3-talking-bright-samsunga555g,R3,talking,bright,Samsung a55 5g,ema0.5,"{""alpha"":0.5}",128,,50,0.029823074585972074,0.11255851851846846
+R3-talking-bright-samsunga555g,R3,talking,bright,Samsung a55 5g,oneeuro,"{""minCutoff"":0.0125,""beta"":300,""dCutoff"":1}",128,,4,0.025667040597634194,0.134879259259267
+R3-talking-dim-samsunga555g,R3,talking,dim,Samsung a55 5g,ema0.5,"{""alpha"":0.5}",126,,50,0.02197585530029458,0.06078496240601986
+R3-talking-dim-samsunga555g,R3,talking,dim,Samsung a55 5g,oneeuro,"{""minCutoff"":0.0125,""beta"":300,""dCutoff"":1}",126,,5,0.021828614667528747,0.08465939849623769

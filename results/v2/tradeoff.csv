@@ -1,0 +1,3 @@
+condition,params,meanJitterStill,medianLagMs,meanTrackErr,nClips
+ema0.5,"{""alpha"":0.5}",0.00065562559266573,9,0.008149775971088853,16
+oneeuro,"{""minCutoff"":0.0125,""beta"":300,""dCutoff"":1}",0.0006462741183085112,2.5,0.007273827349625238,16
