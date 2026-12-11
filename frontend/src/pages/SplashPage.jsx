@@ -39,7 +39,7 @@ import ingredientAnalysisImg from "../assets/images/ingredient-analysis-img.png"
 import tryOn1Img from "../assets/images/tryon-1.png";
 import tryOn2Img from "../assets/images/tryon-2.png";
 import tryOn3Img from "../assets/images/tryon-3.png";
-import chromaHomeImg from "../assets/images/chroma-home-img.png";
+import chromaHomeImg from "../assets/images/chroma-thumbnail.jpg";
 import { getColorName } from "../utils/colorNames";
 
 // Hero background stills, crossfaded in a loop (last frame fades back into the first).
@@ -122,7 +122,12 @@ const featureIconPop = (reduceMotion) => {
 
 /* Drives the reveal states for its children. The wrapper itself never moves (only its
    children do), so its viewport intersection stays stable mid-animation. */
-function Reveal({ variants = revealContainer, amount = 0.25, children, ...rest }) {
+function Reveal({
+  variants = revealContainer,
+  amount = 0.25,
+  children,
+  ...rest
+}) {
   const [state, setState] = useState("below");
   const [timesLeft, setTimesLeft] = useState(0);
   return (
@@ -152,7 +157,8 @@ const GRAIN_TEXTURE =
 
 const DOT_MASKS = {
   top: "radial-gradient(ellipse 80% 60% at 50% 0%, black, transparent 75%)",
-  bottom: "radial-gradient(ellipse 80% 60% at 50% 100%, black, transparent 75%)",
+  bottom:
+    "radial-gradient(ellipse 80% 60% at 50% 100%, black, transparent 75%)",
   left: "radial-gradient(ellipse 60% 80% at 0% 50%, black, transparent 75%)",
   right: "radial-gradient(ellipse 60% 80% at 100% 50%, black, transparent 75%)",
 };
@@ -160,10 +166,16 @@ const DOT_MASKS = {
 function SectionTexture({ dots = "top" }) {
   const mask = DOT_MASKS[dots];
   return (
-    <div aria-hidden="true" className="pointer-events-none absolute inset-0 -z-10">
+    <div
+      aria-hidden="true"
+      className="pointer-events-none absolute inset-0 -z-10"
+    >
       <div
         className="absolute inset-0 opacity-35 mix-blend-multiply"
-        style={{ backgroundImage: GRAIN_TEXTURE, backgroundSize: "180px 180px" }}
+        style={{
+          backgroundImage: GRAIN_TEXTURE,
+          backgroundSize: "180px 180px",
+        }}
       />
       {mask && (
         <div
@@ -185,21 +197,43 @@ function SectionTexture({ dots = "top" }) {
 // The Chromascope logo butterfly, using the shapes and colors of assets/logos/chro-logo-animate.svg
 // (inlined so each side's wings can flap from the center line). The head piece stays still,
 // the whole butterfly drifts and tilts gently, and everything holds still for reduced motion.
-function Butterfly({ className = "", flapSeconds = 1.6, driftSeconds = 6, reduceMotion }) {
+function Butterfly({
+  className = "",
+  flapSeconds = 1.6,
+  driftSeconds = 6,
+  reduceMotion,
+}) {
   const flap = reduceMotion ? undefined : { scaleX: [1, 0.3, 1] };
-  const flapTransition = { duration: flapSeconds, repeat: Infinity, ease: "easeInOut" };
+  const flapTransition = {
+    duration: flapSeconds,
+    repeat: Infinity,
+    ease: "easeInOut",
+  };
 
   return (
-    <div aria-hidden="true" className={`pointer-events-none absolute -z-10 ${className}`}>
+    <div
+      aria-hidden="true"
+      className={`pointer-events-none absolute -z-10 ${className}`}
+    >
       <motion.svg
         viewBox="0 0 990 990"
         fill="none"
         className="h-auto w-full"
-        animate={reduceMotion ? undefined : { y: [0, -12, 0], rotate: [-5, 4, -5] }}
-        transition={{ duration: driftSeconds, repeat: Infinity, ease: "easeInOut" }}
+        animate={
+          reduceMotion ? undefined : { y: [0, -12, 0], rotate: [-5, 4, -5] }
+        }
+        transition={{
+          duration: driftSeconds,
+          repeat: Infinity,
+          ease: "easeInOut",
+        }}
       >
         {/* Left wings */}
-        <motion.g style={{ originX: 1, originY: 0.5 }} animate={flap} transition={flapTransition}>
+        <motion.g
+          style={{ originX: 1, originY: 0.5 }}
+          animate={flap}
+          transition={flapTransition}
+        >
           <path
             d="M58.631 147.78C56.0606 100.021 105.912 67.202 148.766 88.4404L431.163 228.397C451.229 238.342 464.438 258.266 465.785 280.621L487.405 639.467L115.939 504.691C92.3787 496.142 76.2066 474.342 74.8596 449.315L58.631 147.78Z"
             fill="#BEAEEE"
@@ -211,7 +245,11 @@ function Butterfly({ className = "", flapSeconds = 1.6, driftSeconds = 6, reduce
           />
         </motion.g>
         {/* Right wings */}
-        <motion.g style={{ originX: 0, originY: 0.5 }} animate={flap} transition={flapTransition}>
+        <motion.g
+          style={{ originX: 0, originY: 0.5 }}
+          animate={flap}
+          transition={flapTransition}
+        >
           <path
             d="M931.408 147.841C933.979 100.069 884.102 67.2489 841.246 88.5143L559.302 228.417C539.25 238.367 526.053 258.284 524.707 280.628L503.086 639.495L874.124 504.7C897.672 496.145 913.833 474.351 915.179 449.334L931.408 147.841Z"
             fill="#BEAEEE"
@@ -422,7 +460,9 @@ export function SplashPage() {
 
   // Arrow keys move between showcase tabs (WAI-ARIA tabs pattern).
   function handleShowcaseKeyDown(event) {
-    const step = { ArrowRight: 1, ArrowDown: 1, ArrowLeft: -1, ArrowUp: -1 }[event.key];
+    const step = { ArrowRight: 1, ArrowDown: 1, ArrowLeft: -1, ArrowUp: -1 }[
+      event.key
+    ];
     if (!step) return;
     event.preventDefault();
     const next = (activeSlide + step + tryOnSlides.length) % tryOnSlides.length;
@@ -465,7 +505,9 @@ export function SplashPage() {
             {/* Entrance on page load: fades in and settles from a slight zoom. */}
             <motion.div
               className="absolute inset-0"
-              initial={prefersReducedMotion ? false : { opacity: 0, scale: 1.08 }}
+              initial={
+                prefersReducedMotion ? false : { opacity: 0, scale: 1.08 }
+              }
               animate={{ opacity: 1, scale: 1 }}
               transition={{ duration: 1.6, ease: "easeOut" }}
             >
@@ -483,7 +525,9 @@ export function SplashPage() {
                     style={{ zIndex: isActive ? 2 : isPrev ? 1 : 0 }}
                     initial={false}
                     animate={{ opacity: isActive || isPrev ? 1 : 0 }}
-                    transition={{ duration: isActive ? SPLASH_FADE_SECONDS : 0 }}
+                    transition={{
+                      duration: isActive ? SPLASH_FADE_SECONDS : 0,
+                    }}
                   />
                 );
               })}
@@ -544,9 +588,15 @@ export function SplashPage() {
                   className="hidden h-px w-10 bg-gray-light sm:block"
                   style={{ opacity: 0.6 }}
                   animate={
-                    prefersReducedMotion ? undefined : { opacity: [0.3, 0.8, 0.3] }
+                    prefersReducedMotion
+                      ? undefined
+                      : { opacity: [0.3, 0.8, 0.3] }
                   }
-                  transition={{ duration: 4.5, repeat: Infinity, ease: "easeInOut" }}
+                  transition={{
+                    duration: 4.5,
+                    repeat: Infinity,
+                    ease: "easeInOut",
+                  }}
                 />
                 {/* Soft sheen: a lighter gray band sliding across the clipped text. */}
                 <motion.span
@@ -561,7 +611,11 @@ export function SplashPage() {
                       ? undefined
                       : { backgroundPositionX: ["150%", "-50%"] }
                   }
-                  transition={{ duration: 4.5, repeat: Infinity, ease: "easeInOut" }}
+                  transition={{
+                    duration: 4.5,
+                    repeat: Infinity,
+                    ease: "easeInOut",
+                  }}
                 >
                   Beautifully Matched,
                   <br className="sm:hidden" /> Safely Guided!
@@ -571,9 +625,15 @@ export function SplashPage() {
                   className="hidden h-px w-10 bg-gray-light sm:block"
                   style={{ opacity: 0.6 }}
                   animate={
-                    prefersReducedMotion ? undefined : { opacity: [0.3, 0.8, 0.3] }
+                    prefersReducedMotion
+                      ? undefined
+                      : { opacity: [0.3, 0.8, 0.3] }
                   }
-                  transition={{ duration: 4.5, repeat: Infinity, ease: "easeInOut" }}
+                  transition={{
+                    duration: 4.5,
+                    repeat: Infinity,
+                    ease: "easeInOut",
+                  }}
                 />
               </motion.p>
               <motion.div variants={revealItemVariants} className="mt-8">
@@ -732,7 +792,8 @@ export function SplashPage() {
                 </span>
               </h2>
               <p className="mt-4 text-lg leading-relaxed text-gray">
-                Try shades on your face, then shop only what&apos;s safe for your skin.
+                Try shades on your face, then shop only what&apos;s safe for
+                your skin.
               </p>
             </motion.div>
 
@@ -795,7 +856,10 @@ export function SplashPage() {
                               : "bg-primary-lighter text-primary"
                           }`}
                         >
-                          <Icon className="h-4 w-4 lg:h-5 lg:w-5" aria-hidden="true" />
+                          <Icon
+                            className="h-4 w-4 lg:h-5 lg:w-5"
+                            aria-hidden="true"
+                          />
                         </span>
                         <span
                           id={`showcase-title-${slide.id}`}
@@ -828,7 +892,9 @@ export function SplashPage() {
                                 initial={{ scaleX: showcaseAutoplay ? 0 : 1 }}
                                 animate={{ scaleX: 1 }}
                                 transition={{
-                                  duration: showcaseAutoplay ? SHOWCASE_INTERVAL_MS / 1000 : 0,
+                                  duration: showcaseAutoplay
+                                    ? SHOWCASE_INTERVAL_MS / 1000
+                                    : 0,
                                   ease: "linear",
                                 }}
                               />
@@ -851,7 +917,11 @@ export function SplashPage() {
                       ? undefined
                       : { x: [0, 30, 0], y: [0, 20, 0], scale: [1, 1.08, 1] }
                   }
-                  transition={{ duration: 12, repeat: Infinity, ease: "easeInOut" }}
+                  transition={{
+                    duration: 12,
+                    repeat: Infinity,
+                    ease: "easeInOut",
+                  }}
                 />
                 <motion.div
                   aria-hidden="true"
@@ -861,7 +931,11 @@ export function SplashPage() {
                       ? undefined
                       : { x: [0, -25, 0], y: [0, -30, 0], scale: [1, 1.1, 1] }
                   }
-                  transition={{ duration: 14, repeat: Infinity, ease: "easeInOut" }}
+                  transition={{
+                    duration: 14,
+                    repeat: Infinity,
+                    ease: "easeInOut",
+                  }}
                 />
 
                 {/* App window frame around the screenshot. */}
@@ -890,7 +964,10 @@ export function SplashPage() {
                         alt={activeShowcase.alt}
                         decoding="async"
                         className="absolute inset-0 h-full w-full object-cover object-top"
-                        initial={{ opacity: 0, scale: prefersReducedMotion ? 1 : 1.05 }}
+                        initial={{
+                          opacity: 0,
+                          scale: prefersReducedMotion ? 1 : 1.05,
+                        }}
                         animate={{ opacity: 1, scale: 1 }}
                         exit={{ opacity: 0 }}
                         transition={{ duration: 0.6, ease: "easeOut" }}
@@ -910,12 +987,23 @@ export function SplashPage() {
                     transition={
                       prefersReducedMotion
                         ? { duration: 0.2 }
-                        : { type: "spring", stiffness: 260, damping: 20, delay: 0.15 }
+                        : {
+                            type: "spring",
+                            stiffness: 260,
+                            damping: 20,
+                            delay: 0.15,
+                          }
                     }
                   >
                     <motion.div
-                      animate={prefersReducedMotion ? undefined : { y: [0, -6, 0] }}
-                      transition={{ duration: 3, repeat: Infinity, ease: "easeInOut" }}
+                      animate={
+                        prefersReducedMotion ? undefined : { y: [0, -6, 0] }
+                      }
+                      transition={{
+                        duration: 3,
+                        repeat: Infinity,
+                        ease: "easeInOut",
+                      }}
                       className="flex items-center gap-2.5 rounded-2xl border border-white/80 bg-white/90 py-2 pl-2 pr-4 shadow-[0_16px_40px_color-mix(in_srgb,var(--color-primary)_22%,transparent)] backdrop-blur-md"
                     >
                       <span
@@ -975,7 +1063,10 @@ export function SplashPage() {
             className="bottom-6 right-2 w-20 rotate-12 opacity-30 sm:bottom-10 sm:right-8 sm:w-32 lg:w-40"
           />
 
-          <Reveal amount={0.15} className="mx-auto max-w-7xl px-4 sm:px-8 lg:px-12">
+          <Reveal
+            amount={0.15}
+            className="mx-auto max-w-7xl px-4 sm:px-8 lg:px-12"
+          >
             <motion.div
               variants={revealItemVariants}
               className="mx-auto mb-12 flex max-w-3xl flex-col items-center text-center sm:mb-16"
@@ -988,8 +1079,8 @@ export function SplashPage() {
                 in mind
               </h2>
               <p className="mt-4 text-lg leading-relaxed text-gray">
-                Choosing cosmetics still comes down to guesswork. The wrong shade
-                wastes money, and the wrong ingredient can harm your skin.
+                Choosing cosmetics still comes down to guesswork. The wrong
+                shade wastes money, and the wrong ingredient can harm your skin.
               </p>
             </motion.div>
 
@@ -1032,7 +1123,10 @@ export function SplashPage() {
             </motion.div>
 
             {/* SDGs laid out like a palette: one swatch per goal, in its official color. */}
-            <motion.div variants={revealItemVariants} className="mt-16 sm:mt-20">
+            <motion.div
+              variants={revealItemVariants}
+              className="mt-16 sm:mt-20"
+            >
               <div className="mb-6 flex flex-col items-center gap-1 text-center lg:flex-row lg:items-end lg:justify-between lg:text-left">
                 <h3 className="font-heading text-2xl font-semibold text-black sm:text-3xl">
                   The goals we support
@@ -1083,7 +1177,10 @@ export function SplashPage() {
           className="relative isolate overflow-hidden bg-primary-lightest py-20 sm:py-28"
         >
           <SectionTexture dots="top" />
-          <Reveal amount={0.15} className="mx-auto max-w-7xl px-4 sm:px-8 lg:px-12">
+          <Reveal
+            amount={0.15}
+            className="mx-auto max-w-7xl px-4 sm:px-8 lg:px-12"
+          >
             <motion.div
               variants={revealItemVariants}
               className="mx-auto mb-12 flex max-w-4xl flex-col items-center text-center sm:mb-16"
@@ -1099,9 +1196,9 @@ export function SplashPage() {
                 </span>
               </h2>
               <p className="mt-5 max-w-2xl text-lg leading-relaxed text-gray">
-                Chromascope brings AI color analysis, ingredient screening, and AR
-                try-on together, so every beauty decision starts from your own
-                profile.
+                Chromascope brings AI color analysis, ingredient screening, and
+                AR try-on together, so every beauty decision starts from your
+                own profile.
               </p>
             </motion.div>
 
@@ -1128,9 +1225,9 @@ export function SplashPage() {
                       One profile, every decision
                     </h3>
                     <p className="mt-3 text-base leading-relaxed text-white/80">
-                      Your season palette and your skin profile work together, so
-                      every product you see is matched to your colors and screened
-                      for your skin.
+                      Your season palette and your skin profile work together,
+                      so every product you see is matched to your colors and
+                      screened for your skin.
                     </p>
                   </div>
 
@@ -1140,13 +1237,15 @@ export function SplashPage() {
                     className="rounded-2xl border border-white/20 bg-white/10 p-4 backdrop-blur-md sm:p-5"
                   >
                     <div className="flex h-10 overflow-hidden rounded-xl">
-                      {seasonGroups.flatMap((group) => group.colors).map((hex, i) => (
-                        <span
-                          key={`${hex}-${i}`}
-                          className="flex-1 transition-[flex-grow] duration-300 hover:grow-[2.5]"
-                          style={{ backgroundColor: hex }}
-                        />
-                      ))}
+                      {seasonGroups
+                        .flatMap((group) => group.colors)
+                        .map((hex, i) => (
+                          <span
+                            key={`${hex}-${i}`}
+                            className="flex-1 transition-[flex-grow] duration-300 hover:grow-[2.5]"
+                            style={{ backgroundColor: hex }}
+                          />
+                        ))}
                     </div>
                     <div className="mt-4 flex flex-wrap items-center gap-2">
                       <span className="inline-flex items-center gap-1.5 rounded-full bg-white px-3 py-1 text-xs font-semibold text-success">
@@ -1192,10 +1291,16 @@ export function SplashPage() {
         </section>
 
         {/* ── How does Chromascope work? ── */}
-        <section id="demo" className="relative isolate overflow-hidden bg-primary-lighter py-20">
+        <section
+          id="demo"
+          className="relative isolate overflow-hidden bg-primary-lighter py-20"
+        >
           <SectionTexture dots="bottom" />
           <Reveal className="mx-auto max-w-5xl px-4 sm:px-8 lg:px-12">
-            <motion.div variants={revealItemVariants} className="mb-10 text-center">
+            <motion.div
+              variants={revealItemVariants}
+              className="mb-10 text-center"
+            >
               <h2 className="font-heading text-4xl font-semibold tracking-tight text-black sm:text-5xl">
                 How does <span className="text-primary">Chromascope</span> work?
               </h2>
@@ -1205,7 +1310,7 @@ export function SplashPage() {
             </motion.div>
 
             <motion.a
-              href="https://youtu.be/YsNq9DVcJNE"
+              href="https://www.youtube.com/watch?v=UZeBuxb8mFU"
               target="_blank"
               rel="noopener noreferrer"
               variants={revealItemVariants}
@@ -1219,10 +1324,10 @@ export function SplashPage() {
               />
               <div className="absolute inset-0 flex flex-col justify-end bg-gradient-to-t from-[#2E1740] via-[#2E1740]/40 to-transparent p-8 sm:p-10">
                 <p className="text-xs font-medium uppercase tracking-[0.2em] text-white/80">
-                  Chromascope Demo Video
+                  Chromascope Demonstration Video
                 </p>
                 <h3 className="mt-2 max-w-md font-heading text-2xl font-semibold text-white sm:text-3xl">
-                  Precision Visualization of Dermal Layers
+                  See Chromascope in Action
                 </h3>
               </div>
               <div className="absolute inset-0 flex items-center justify-center bg-black/0 transition-colors duration-300 group-hover:bg-black/15">
